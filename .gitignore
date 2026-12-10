@@ -1,0 +1,20 @@
+# 构建产物
+build/
+dist/
+dist_single/
+*.exe
+*.msi
+*.msix
+installer/输出/
+# 演示与临时数据
+demo_data/
+__pycache__/
+*.pyc
+# 运行期日志与抓图临时文件
+tools/_fw.log
+docs/screenshots/_tmp_body.png
+docs/screenshots/_wheel.png
+# 本地数据库
+*.db
+*.db-journal
+data/

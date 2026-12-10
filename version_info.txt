@@ -1,0 +1,35 @@
+# PyInstaller 版本资源：让 exe 的「属性 → 详细信息」里有版本、产品名、版权
+# 商店提审与杀软报毒时会看这些信息，空着显得不规范。版本号必须与 theme.APP_VERSION 一致。
+VSVersionInfo(
+    ffi=FixedFileInfo(
+        filevers=(1, 10, 0, 0),
+        prodvers=(1, 10, 0, 0),
+        mask=0x3F,
+        flags=0x0,
+        OS=0x40004,
+        fileType=0x1,
+        subtype=0x0,
+        date=(0, 0),
+    ),
+    kids=[
+        StringFileInfo(
+            [
+                StringTable(
+                    u'080404B0',
+                    [
+                        StringStruct(u'CompanyName', u'绿化工程考勤工资管理'),
+                        StringStruct(u'FileDescription', u'绿化工程考勤工资管理 —— 工地考勤与工资核算'),
+                        StringStruct(u'FileVersion', u'1.10.0.0'),
+                        StringStruct(u'InternalName', u'LvHuaAttendance'),
+                        StringStruct(u'LegalCopyright', u'Copyright (C) 2026'),
+                        StringStruct(u'OriginalFilename', u'绿化考勤工资管理.exe'),
+                        StringStruct(u'ProductName', u'绿化工程考勤工资管理'),
+                        StringStruct(u'ProductVersion', u'1.10.0.0'),
+                        StringStruct(u'Comments', u'单机离线运行，数据只保存在本机'),
+                    ],
+                )
+            ]
+        ),
+        VarFileInfo([VarStruct(u'Translation', [2052, 1200])]),
+    ],
+)

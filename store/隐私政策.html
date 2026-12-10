@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绿化工程考勤工资管理 · 隐私政策</title>
+<style>
+  :root { --ink:#1F2937; --muted:#5B6878; --line:#E3E9F1; --brand:#2E7D32; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#F5F7FA; color:var(--ink);
+         font:16px/1.75 "Microsoft YaHei","PingFang SC",system-ui,sans-serif; }
+  .wrap { max-width:820px; margin:0 auto; padding:48px 24px 72px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:36px 40px; }
+  h1 { font-size:26px; margin:0 0 6px; color:var(--brand); }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:28px; }
+  h2 { font-size:19px; margin:32px 0 10px; padding-top:6px; }
+  p { margin:10px 0; }
+  ul { margin:10px 0 10px 22px; padding:0; }
+  li { margin:6px 0; }
+  code, pre { background:#F3F6FA; border-radius:8px; font-family:Consolas,monospace; font-size:14px; }
+  code { padding:2px 6px; }
+  pre { padding:12px 14px; overflow:auto; }
+  .lead { background:#EDF7EE; border-left:4px solid var(--brand); padding:14px 18px; border-radius:10px; }
+  hr { border:none; border-top:1px solid var(--line); margin:36px 0 0; }
+  .foot { color:var(--muted); font-size:13px; margin-top:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>绿化工程考勤工资管理 · 隐私政策</h1>
+    <div class="meta">最后更新：2026 年 12 月 10 日　·　适用版本：1.10.0 及以后</div>
+
+    <h2>一句话说明</h2>
+    <p class="lead"><strong>这个软件不注册、不联网、不上传。你记的考勤和工资只存在你自己这台电脑上，我们看不到，也拿不到。</strong><br>（1.10.0 新增的「云盘备份」是你自己把备份放进的文件夹，同步由你电脑上的云盘客户端完成，不经过我们。）</p>
+
+    <h2>我们收集哪些信息</h2>
+    <p>不收集。</p>
+    <ul>
+      <li>不需要手机号、邮箱、微信、账号，打开就能用。</li>
+      <li>软件内没有统计 SDK、没有广告 SDK、没有崩溃上报 SDK，不会向任何服务器发送数据。</li>
+      <li>软件不做网络请求，断网状态下功能完全一致。</li>
+    </ul>
+
+    <h2>数据存在哪里</h2>
+    <p>所有业务数据（员工资料、考勤、借款、补贴扣款、结算、证件照片）都保存在本机：</p>
+    <pre>C:\Users\&lt;你的用户名&gt;\AppData\Local\绿化工程考勤工资管理\data</pre>
+    <p>其中 <code>attendance.db</code> 是标准 SQLite 数据库，<code>idcards</code> 子目录存放你上传的证件照片，<code>backups</code> 子目录存放备份文件。这个目录只有你这台电脑上的这个 Windows 账户能读写。</p>
+
+    <h2>数据会不会被传出去</h2>
+    <p>不会由软件传出去。只有以下三种情况会让数据离开这台电脑，且都由你自己发起：</p>
+    <ul>
+      <li><strong>你点「备份」</strong>：在本地生成一份 <code>.db</code> 备份文件；你把它拷到 U 盘、网盘、微信，是你自己的操作。</li>
+      <li><strong>你开了「云盘备份」</strong>：软件只是把备份文件<strong>复制到你选的那个文件夹</strong>。若该文件夹是 OneDrive、坚果云等云盘的同步目录，则是<strong>你电脑上的云盘客户端</strong>按你与该服务商的协议同步上去，软件本身不联网、不登录、不接触你的云盘账号。</li>
+      <li><strong>你点「导出 Excel」或「导出 PDF」</strong>：在本地生成 <code>.xlsx</code> / <code>.pdf</code> 文件，保存位置由你选择。</li>
+    </ul>
+    <p>我们没有任何服务器，也没有任何把你的数据传出去的通道。</p>
+    <p><strong>提醒</strong>：备份文件含员工姓名、身份证号、手机号和证件照，属敏感个人信息。启用云盘备份前，请确认云盘账号已开启二次验证，并与员工说明情况；这项决定与责任在你。</p>
+
+    <h2>证件照片</h2>
+    <ul>
+      <li>照片只保存在本机 <code>data\idcards</code> 目录；</li>
+      <li>不会上传、不会识别、不会做任何自动分析；</li>
+      <li>删除员工或点「清空全部数据（恢复出厂）」时，照片文件一起删除；</li>
+      <li>是否上传证件照完全由你决定，不上传也能正常记考勤、算工资。</li>
+    </ul>
+
+    <h2>登录密码</h2>
+    <p>如果你在「设置」里设了密码，密码只以 SHA-256 摘要形式保存在本机数据库，不保存明文，也不发往任何地方。忘记密码无法找回，但数据仍在本地，可以用备份文件恢复。</p>
+
+    <h2>备份与删除</h2>
+    <ul>
+      <li><strong>备份</strong>：设置 → 数据与备份 →「立即备份数据库」。</li>
+      <li><strong>云盘备份</strong>：设置 → 数据与备份 →「云盘备份」，选一个本机已在同步的云盘文件夹并勾选「开启云盘备份」；之后每次备份都会自动复制一份进去（默认保留最近 60 份）。可随时关闭，已同步上去的文件需你到云盘里自行删除。</li>
+      <li><strong>恢复</strong>：设置 → 数据与备份 →「从备份恢复」（恢复前会自动另存当前数据）。</li>
+      <li><strong>彻底删除</strong>：设置 → 数据与备份 →「清空全部数据（恢复出厂）」。</li>
+      <li><strong>完全卸载</strong>：卸载不会自动删数据；如需一并清除，手动删除 <code>C:\Users\&lt;用户名&gt;\AppData\Local\绿化工程考勤工资管理</code> 整个文件夹。</li>
+    </ul>
+
+    <h2>儿童隐私</h2>
+    <p>本软件是给成年人工作使用的记工工具，不面向儿童，也不收集任何人的信息。</p>
+
+    <h2>第三方组件</h2>
+    <p>软件使用 Python 与 PySide6（Qt for Python）构建。Qt 以 LGPL v3 授权，版权归 The Qt Company 所有。除此之外不包含任何会联网或收集数据的第三方组件。</p>
+
+    <h2>政策更新</h2>
+    <p>如果将来版本增加了新的联网功能，我们会在更新说明和本页面明确写出来，并在此之前不会启用。</p>
+
+    <h2>联系方式</h2>
+    <p>如对本政策有疑问，请联系：<strong>（填写支持邮箱）</strong></p>
+
+    <hr>
+    <div class="foot">本页可直接作为商店「隐私政策网址」使用：把文件放到任意静态网站（自己的站点、博客、GitHub Pages 均可），把网址填到 Partner Center。</div>
+  </div>
+</div>
+</body>
+</html>
